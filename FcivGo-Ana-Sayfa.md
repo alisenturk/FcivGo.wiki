@@ -1,5 +1,3 @@
-# Welcome to the FcivGo wiki!
-
 FcivGo uygulaması GOLang ile yazılmış bir dosya doğrulaması kod üretimi yapan uygulamadır. 
 
 ## Kullanımı 
